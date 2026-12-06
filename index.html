@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -150,27 +151,31 @@ nav a[aria-current=page]{color:var(--ink);box-shadow:0 2px 0 #a855f7}
 .palm{height:min(34vw,210px)}
 h2,.cat h3{display:inline-block}
 .herobg .btn.alt{background:rgba(26,11,46,.55)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:500px){.two{grid-template-columns:1fr}}
+input[type=file]{width:100%;color:var(--mute);font:inherit}
+input[type=file]::file-selector-button{background:#2a1450;color:var(--ink);border:1px solid #5b3a7a;border-radius:6px;padding:.5rem .9rem;margin-right:.8rem;font:inherit;cursor:pointer}
 </style>
 </head>
 <body>
 
 <header><div class="wrap">
   <a class="logo" href="#home" id="brand">LMZ CLEANZ</a>
-  <nav aria-label="Main"><a href="#home">Home</a><a href="#services">Services</a><a href="#how">How it works</a><a href="#about">About</a><a href="#ship">Send your shoes</a><a href="#faq">FAQ</a></nav>
+  <nav aria-label="Main"><a href="#home">Home</a><a href="#services">Services</a><a href="#how">How it works</a><a href="#about">About</a><a href="#quote">Get a quote</a><a href="#faq">FAQ</a></nav>
 </div></header>
 
 <main id="top">
 <div class="herobg" id="herobg"><svg class="palm l" viewBox="0 0 200 300" aria-hidden="true"><path d="M100 300C95 220 105 150 120 90" stroke="#12061f" stroke-width="9" fill="none"/><g fill="#12061f"><path d="M120 90C80 60 40 70 10 110C50 85 85 85 120 90Z"/><path d="M120 90C90 40 50 25 20 40C60 45 95 65 120 90Z"/><path d="M120 90C130 40 160 15 195 25C160 40 140 60 120 90Z"/><path d="M120 90C160 70 190 85 198 120C170 100 145 95 120 90Z"/><path d="M120 90C110 60 100 30 105 5C120 35 125 60 120 90Z"/></g></svg><svg class="palm r" viewBox="0 0 200 300" aria-hidden="true"><path d="M100 300C95 220 105 150 120 90" stroke="#12061f" stroke-width="9" fill="none"/><g fill="#12061f"><path d="M120 90C80 60 40 70 10 110C50 85 85 85 120 90Z"/><path d="M120 90C90 40 50 25 20 40C60 45 95 65 120 90Z"/><path d="M120 90C130 40 160 15 195 25C160 40 140 60 120 90Z"/><path d="M120 90C160 70 190 85 198 120C170 100 145 95 120 90Z"/><path d="M120 90C110 60 100 30 105 5C120 35 125 60 120 90Z"/></g></svg><div class="wrap hero">
   <div>
     <h1>Fresh kicks, posted to your door.</h1>
-    <p id="tagline">Hand cleaning and restoration for sneakers, boots and leather shoes. Pay online, post them to us, and we post them back. Most jobs take up to a week.</p>
+    <p id="tagline">Hand cleaning and restoration for sneakers, boots and leather shoes. Choose a service, post your shoes to us, and we post them back. Most jobs take up to a week.</p>
     <div class="cta"><a class="btn" href="#services">See services and prices</a><a class="btn alt" href="#how">How it works</a></div>
   </div>
 </div></div>
 
 <section id="services"><div class="wrap">
   <h2>Services</h2>
-  <p class="lede">Browse by what your shoes need, then pay securely online. You can order more than one service for the same pair. Then post your shoes to us using the Send your shoes tab.</p>
+  <p class="lede">Browse by what your shoes need and tap Get a quote on the service you want. Every pair is different, so we email you a price and how to pay. You can ask for more than one service for the same pair.</p>
   <div id="svcGrid"></div>
 </div></section>
 
@@ -178,8 +183,8 @@ h2,.cat h3{display:inline-block}
   <h2>How it works</h2>
   <p class="lede">Four steps. You only need a box and a postage label.</p>
   <ol class="steps">
-    <li><h3>Choose and pay</h3><p>Pick a service above and check out. You get a receipt by email straight away.</p></li>
-    <li><h3>Pack and post</h3><p>Send your shoes to us with the details form filled in. Packing tips are below.</p></li>
+    <li><h3>Choose a service</h3><p>Pick a service and tell us about your shoes with a quick form.</p></li>
+    <li><h3>Quote and pay</h3><p>We email you a price. Once you have paid, we email you a prepaid postage label.</p></li>
     <li><h3>We restore them</h3><p>We confirm they arrived, then clean and restore them by hand. Up to a week, depending on the service.</p></li>
     <li><h3>We send them back</h3><p>You get an email with tracking and a photo of the finished pair.</p></li>
   </ol>
@@ -190,33 +195,37 @@ h2,.cat h3{display:inline-block}
   <p>I started LMZ CLEANZ because I love a fresh pair and I want to be the person everyone sends theirs to. Every pair gets treated like my own, and if I can’t fix something, you don’t pay for it.</p>
 </div></section>
 
-<section id="ship"><div class="wrap">
-  <h2>Send your shoes</h2>
-  <p class="lede">Already paid? Post your shoes to either address below, then fill in the form so we know whose pair is whose.</p>
+<section id="quote"><div class="wrap">
+  <h2>Get a quote</h2>
+  <p class="lede">Tell us about your shoes and we will email you a price and how to pay. Once it is paid, we email you a prepaid postage label.</p>
   <div class="ship">
     <div class="panel">
-      <h3>Where to post your shoes</h3>
-      <div id="drops"></div>
-      <h3>Packing tips</h3>
+      <h3>What happens next</h3>
       <ul class="pack">
-        <li>Remove laces if you want them cleaned separately.</li>
-        <li>Stuff the toes with paper so they keep their shape.</li>
-        <li>Use a sturdy box and wrap each shoe in a bag.</li>
-        <li>Keep your tracking number until we confirm arrival.</li>
-        <li>Add a note with your name and order email inside the box.</li>
-        <li>Use the exact name and reference shown for the address you choose.</li>
+        <li>We read your details and email you a price.</li>
+        <li>If you are happy, we send payment details.</li>
+        <li>Once it is paid, we email you a prepaid postage label.</li>
+        <li>Pack your shoes with the toes stuffed with paper and each shoe in a bag.</li>
+        <li>We restore them and post them back to you.</li>
       </ul>
+      <p class="note" style="color:var(--mute)">Adding photos of your shoes helps us give you an accurate price.</p>
     </div>
     <form class="panel" id="form">
-      <h3>Shoe details</h3>
+      <h3>Your details</h3>
       <label for="name">Your name</label><input type="text" id="name" name="name" required autocomplete="name">
-      <label for="email">Email used at checkout</label><input type="email" id="email" name="email" required autocomplete="email">
-      <label for="service">Service you paid for</label><select id="service" name="service" required></select>
+      <label for="email">Your email</label><input type="email" id="email" name="email" required autocomplete="email">
+      <label for="phone">Phone number (optional)</label><input type="text" id="phone" name="phone" autocomplete="tel">
+      <label for="a1">Address line 1</label><input type="text" id="a1" name="address_line_1" required autocomplete="address-line1">
+      <label for="a2">Address line 2 (optional)</label><input type="text" id="a2" name="address_line_2" autocomplete="address-line2">
+      <div class="two"><div><label for="city">Town or city</label><input type="text" id="city" name="town_city" required autocomplete="address-level2"></div><div><label for="pc">Postcode</label><input type="text" id="pc" name="postcode" required autocomplete="postal-code"></div></div>
+      <label for="service">Service you want quoted</label><select id="service" name="service" required></select>
       <label for="shoes">Shoe brand and model</label><input type="text" id="shoes" name="shoes" required placeholder="e.g. Nike Air Force 1, white">
-      <label for="drop">Which address did you post them to?</label><select id="drop" name="dropoff" required></select>
       <label for="notes">Anything we should know?</label><textarea id="notes" name="notes" placeholder="Stains, scuffs, sole damage, colours to match"></textarea>
-      <label for="track">Tracking number (optional)</label><input type="text" id="track" name="tracking">
-      <p style="margin:1rem 0 0"><button class="btn" type="submit">Send details</button></p>
+      
+      <label for="photos">Photos of your shoes (optional)</label><input type="file" id="photos" name="attachment" accept="image/*" multiple>
+      <p class="note" style="color:var(--mute);margin:.4rem 0 0">Up to 5MB each. The front, sides, soles and any damage help us quote accurately.</p>
+      <label style="display:flex;gap:.6rem;align-items:flex-start;font-weight:400;margin-top:1.2rem"><input type="checkbox" name="consent" required style="margin-top:.35rem"><span>I agree that LMZ CLEANZ can use these details to contact me and arrange postage. My address is only shared with the courier.</span></label>
+      <p style="margin:1rem 0 0"><button class="btn" type="submit">Request my quote</button></p>
       <p id="msg" role="status"></p>
     </form>
   </div>
@@ -226,7 +235,8 @@ h2,.cat h3{display:inline-block}
   <h2>Questions</h2>
   <details><summary>How long does it take?</summary><p>Up to a week once your shoes arrive, depending on the service, plus the time in the post each way.</p></details>
   <details><summary>What if the damage is worse than expected?</summary><p>We email you before doing any extra work. You can approve the extra cost or ask us to stick to the original service.</p></details>
-  <details><summary>How much is postage?</summary><p>You pay the postage to get your shoes to us. The cost depends on the carrier and the size of your parcel.</p></details>
+  <details><summary>How do I pay?</summary><p>After you ask for a quote, we email you a price and payment details. Only pay after you have received our email.</p></details>
+  <details><summary>How do I send my shoes?</summary><p>Once your quote is paid, we email you a prepaid postage label. Print it, stick it on your parcel and drop it off.</p></details>
   <details><summary>What if something gets lost in the post?</summary><p>Use a tracked service and keep your receipt. Tell us your tracking number and we will watch for the parcel. We recommend insuring valuable pairs.</p></details>
   <details><summary>Can you restore any shoe?</summary><p>We work on most leather, suede, canvas and knit shoes. If we cannot fix something, you get a refund for it. If we can only do part of a job, you get a discount for the part we cannot do.</p></details>
 </div></section>
@@ -234,7 +244,7 @@ h2,.cat h3{display:inline-block}
 
 <footer><div class="wrap">
   <span>© <span id="yr"></span> <span id="brand2">LMZ CLEANZ</span></span>
-  <span><a id="mail" href="#">Email us</a> · <a id="tel" href="#">Call or text</a></span>
+  <span><a id="mail" href="#">Email us</a><span id="telwrap"> · <a id="tel" href="#">Call or text</a></span></span>
 </div></footer>
 
 <script>
@@ -244,12 +254,9 @@ const CONFIG = {
   currency: "£",                       // change to $ or € if needed
   email: "lmzshoecleanz@gmail.com",
   phone: "07446349583",
-  dropoffs: [
-    { name: "InPost locker, Lower Sydenham Station", lines: "24/7 InPost Locker\nLower Sydenham Station\nLocker ID: UKLON00271\nLondon SE26 5BN" },
-    { name: "Evri, Southend Lane Post Office", lines: "Southend Lane Post Office\nSouthend Lane\nLondon SE6 3ND\nReference: LMZ CLEANZ" }
-  ],
-  // Free form service: sign up at formspree.io, create a form, paste its URL here.
-  formEndpoint: "",                    // e.g. "https://formspree.io/f/abcdwxyz"
+  showPhone: false,                    // set true to show your number in the footer
+  // Sign up for a form service that accepts photo uploads and paste its link below.
+  formEndpoint: "",   // Your form service link. It must accept file uploads so photos reach you.
   services: [
     { cat: "Cleaning", name: "Essential clean",      price: 20, desc: "Surface clean of uppers, midsoles and laces. Best for lightly worn trainers.", pay: "" },
     { cat: "Cleaning", name: "Deep clean",           price: 30, desc: "Full hand wash inside and out, soles scrubbed, laces washed, deodorised.", pay: "" },
@@ -282,16 +289,8 @@ const CONFIG = {
 const $ = id => document.getElementById(id);
 document.title = CONFIG.brand + " – Mail-in shoe cleaning and restoration";
 $("brand").textContent = $("brand2").textContent = CONFIG.brand;
-CONFIG.dropoffs.forEach(d => {
-  const b = document.createElement("div");
-  b.innerHTML = "<h3 style='font-size:1.05rem'></h3><address></address>";
-  b.querySelector("h3").textContent = d.name;
-  b.querySelector("address").textContent = d.lines;
-  $("drops").appendChild(b);
-  const o = document.createElement("option"); o.textContent = o.value = d.name; $("drop").appendChild(o);
-});
 $("mail").href = "mailto:" + CONFIG.email;
-$("tel").href = "tel:" + CONFIG.phone;
+if (CONFIG.showPhone) $("tel").href = "tel:" + CONFIG.phone; else $("telwrap").remove();
 $("yr").textContent = new Date().getFullYear();
 
 // Services
@@ -312,15 +311,14 @@ CONFIG.services.forEach(s => {
   const d = document.createElement("div");
   d.className = "svc" + (s.popular ? " pop" : "");
   const custom = !s.price;
-  const link = s.pay || ("mailto:" + CONFIG.email + "?subject=" + encodeURIComponent(s.name));
   d.innerHTML = (s.popular ? '<span class="tag">Most popular</span>' : "") +
     "<h3></h3><div class='price'></div><p></p><a class='btn'></a>";
   d.querySelector("h3").textContent = s.name;
   d.querySelector(".price").textContent = custom ? "Quote" : (s.from ? "From " : "") + CONFIG.currency + s.price;
   d.querySelector("p").textContent = s.desc;
   const a = d.querySelector("a");
-  a.textContent = custom ? "Ask for a quote" : "Buy now";
-  a.href = link;
+  a.textContent = "Get a quote"; a.addEventListener("click", () => { $("service").value = s.name; });
+  a.href = "#quote";
   box.appendChild(d);
   const o = document.createElement("option");
   o.textContent = s.name; o.value = s.name; sel.appendChild(o);
@@ -329,19 +327,20 @@ CONFIG.services.forEach(s => {
 // Details form
 $("form").addEventListener("submit", async e => {
   e.preventDefault();
-  const msg = $("msg"), f = e.target, data = Object.fromEntries(new FormData(f));
+  const msg = $("msg"), f = e.target, data = Object.fromEntries([...new FormData(f)].filter(([k, v]) => typeof v === "string")), tooBig = [...$("photos").files].some(x => x.size > 5 * 1024 * 1024);
+  if (tooBig) { msg.className = "bad"; msg.textContent = "Please choose photos under 5MB each."; return; }
   msg.className = ""; msg.textContent = "Sending…";
   if (!CONFIG.formEndpoint) {
     const body = Object.entries(data).map(([k, v]) => k + ": " + v).join("\n");
     location.href = "mailto:" + CONFIG.email + "?subject=" + encodeURIComponent("Shoe details from " + data.name) + "&body=" + encodeURIComponent(body);
-    msg.textContent = "Your email app should open. Send the message to finish.";
+    msg.textContent = "Your email app should open. Attach your photos to that email, then send it to finish.";
     return;
   }
   try {
-    const r = await fetch(CONFIG.formEndpoint, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(data) });
+    const r = await fetch(CONFIG.formEndpoint, { method: "POST", headers: { "Accept": "application/json" }, body: new FormData(f) });
     if (!r.ok) throw new Error();
     f.reset(); msg.className = "ok";
-    msg.textContent = "Thanks. We have your details and will email you when your shoes arrive.";
+    msg.textContent = "Thanks. We will email you a price.";
   } catch (_) {
     msg.className = "bad";
     msg.textContent = "That did not send. Check your connection and try again, or email " + CONFIG.email + ".";
@@ -411,7 +410,7 @@ if (!calm) {
 }
 
 // ---- Tabs: show one page at a time ----
-const pages = { home: "herobg", services: "services", how: "how", about: "about", ship: "ship", faq: "faq" };
+const pages = { home: "herobg", services: "services", how: "how", about: "about", quote: "quote", faq: "faq" };
 Object.values(pages).forEach(id => $(id).classList.add("page"));
 function go() {
   const k = (location.hash || "#home").slice(1), key = pages[k] ? k : "home";
